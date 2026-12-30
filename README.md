@@ -1,7 +1,7 @@
 # sbt-softwaremill
 
 [![CI](https://github.com/softwaremill/sbt-softwaremill/actions/workflows/ci.yml/badge.svg)](https://github.com/softwaremill/sbt-softwaremill/actions/workflows/ci.yml)
-[![Maven Central](https://maven-badges.herokuapp.com/maven-central/com.softwaremill.sbt-softwaremill/sbt-softwaremill-common/badge.svg)](https://maven-badges.herokuapp.com/maven-central/com.softwaremill.sbt-softwaremill/sbt-softwaremill-common)  
+[![Maven Central](https://maven-badges.sml.io/maven-central/com.softwaremill.sbt-softwaremill/sbt-softwaremill-common/badge.svg)](https://maven-badges.sml.io/maven-central/com.softwaremill.sbt-softwaremill/sbt-softwaremill-common)  
 
 A sane set of common build settings.
 
